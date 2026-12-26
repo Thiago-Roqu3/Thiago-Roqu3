@@ -1,38 +1,30 @@
-<h1 align="center">Thiago</h1>
-<p align="center"><strong>Software Development · Windows · Security & Privacy</strong></p>
-<p align="center">Building practical software with a focus on performance, reliability and thoughtful user experiences.</p>
+# Hi, I’m Thiago
+
+I build **Windows and Android apps** that work offline and keep data on your device. I’m especially interested in how interface design can make decisions easier, from choosing which files to delete to planning how much to spend today.
+
+## Featured projects
+
+### [CacheVoid](https://github.com/Thiago-Roqu3/CacheVoid) · Windows
+
+I built CacheVoid in **Rust** to answer a simple question — what’s taking up space on my PC? It breaks down disk usage by app, finds duplicate files and lets you review the exact paths before deleting anything.
+
+<a href="https://github.com/Thiago-Roqu3/CacheVoid"><img src="https://raw.githubusercontent.com/Thiago-Roqu3/CacheVoid/main/docs/inicio.png" alt="CacheVoid dashboard in Portuguese showing disk space, the largest caches and cleanup history using sample data" width="100%"></a>
+
+[View source](https://github.com/Thiago-Roqu3/CacheVoid) · [Releases](https://github.com/Thiago-Roqu3/CacheVoid/releases) · [Windows tests](https://github.com/Thiago-Roqu3/CacheVoid/actions/workflows/windows.yml)
+
+### Sobrou · Android and Windows
+
+How much can I spend today and still stay within my monthly budget? Sobrou uses your remaining balance and the days left in the month to calculate a daily allowance. You can start tracking expenses without an account.
+
+| Edition | Highlights |
+| --- | --- |
+| [**Android**](https://github.com/Thiago-Roqu3/Sobrou) | Track installments, set category limits and check your balance from a home screen widget. |
+| [**Windows**](https://github.com/Thiago-Roqu3/Sobrou-Desktop) | Compare spending across months in a native **Rust** and **Slint** app with a local **SQLCipher** database and optional Windows Hello access. |
+
+## Security work
+
+In my [fork of Raul Otimização](https://github.com/Thiago-Roqu3/painelraulteste), I work on security hardening and regression tests for an **Electron** and **React** app. One area I focus on is how the interface requests privileged Windows operations.
 
 ---
 
-### Featured projects
-
-| Project | Focus |
-| :--- | :--- |
-| [**CacheVoid**](https://github.com/Thiago-Roqu3/CacheVoid) | Portable Windows utility for disk cleanup, cache management and system diagnostics. |
-| [**Sobrou**](https://github.com/Thiago-Roqu3/Sobrou) | Offline-first personal finance management for Android. |
-| [**Sobrou Desktop**](https://github.com/Thiago-Roqu3/Sobrou-Desktop) | Native Windows personal finance application with encrypted local storage. |
-
-### Technologies
-
-![Rust](https://img.shields.io/badge/Rust-18181B?style=flat-square&logo=rust&logoColor=white)
-![Slint](https://img.shields.io/badge/Slint-18181B?style=flat-square)
-![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB)
-![Electron](https://img.shields.io/badge/Electron-18181B?style=flat-square&logo=electron&logoColor=9FEAF9)
-![Windows](https://img.shields.io/badge/Windows-18181B?style=flat-square)
-![Android](https://img.shields.io/badge/Android-18181B?style=flat-square&logo=android&logoColor=3DDC84)
-
-### Engineering priorities
-
-- Security and privacy by design
-- Native performance and efficient resource usage
-- Clear, accessible and consistent interfaces
-- Maintainable code and reliable releases
-
-### Other repositories
-
-- [painelraulteste](https://github.com/Thiago-Roqu3/painelraulteste) — Windows optimization tooling and security hardening work.
-- [Ally](https://github.com/Thiago-Roqu3/Ally) — Repository related to the Ally AI assistant.
-
----
-
-<p align="center"><a href="https://github.com/Thiago-Roqu3?tab=repositories">Explore repositories</a></p>
+[All repositories](https://github.com/Thiago-Roqu3?tab=repositories) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3AThiago-Roqu3)
