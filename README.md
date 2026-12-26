@@ -1,30 +1,33 @@
-# Hi, I’m Thiago
+<div align="center">
+  <img src="assets/tr.png" width="128" alt="Thiago · TR">
+  <h1>Thiago</h1>
+  <p><strong>Software developer · Windows &amp; Android</strong></p>
+  <p>I build apps that work offline and keep your data on your device.<br>
+  I care about the details that help people make decisions, from reviewing files before deletion to planning a daily budget.</p>
+  <p><a href="#selected-work">Selected work</a> &nbsp; · &nbsp; <a href="#security">Security</a> &nbsp; · &nbsp; <a href="https://github.com/Thiago-Roqu3?tab=repositories">All repositories ↗</a></p>
+</div>
 
-I build **Windows and Android apps** that work offline and keep data on your device. I’m especially interested in how interface design can make decisions easier, from choosing which files to delete to planning how much to spend today.
+## Selected work
 
-## Featured projects
+### [CacheVoid](https://github.com/Thiago-Roqu3/CacheVoid)
 
-### [CacheVoid](https://github.com/Thiago-Roqu3/CacheVoid) · Windows
+<sub>WINDOWS &nbsp; / &nbsp; Rust</sub>
 
-I built CacheVoid in **Rust** to answer a simple question — what’s taking up space on my PC? It breaks down disk usage by app, finds duplicate files and lets you review the exact paths before deleting anything.
+Find out which apps are taking up disk space. CacheVoid groups caches by app, finds duplicate files and shows exactly which paths will be removed before you confirm.
 
-<a href="https://github.com/Thiago-Roqu3/CacheVoid"><img src="https://raw.githubusercontent.com/Thiago-Roqu3/CacheVoid/main/docs/inicio.png" alt="CacheVoid dashboard in Portuguese showing disk space, the largest caches and cleanup history using sample data" width="100%"></a>
+[Releases](https://github.com/Thiago-Roqu3/CacheVoid/releases) &nbsp; · &nbsp; [Windows tests](https://github.com/Thiago-Roqu3/CacheVoid/actions/workflows/windows.yml)
 
-[View source](https://github.com/Thiago-Roqu3/CacheVoid) · [Releases](https://github.com/Thiago-Roqu3/CacheVoid/releases) · [Windows tests](https://github.com/Thiago-Roqu3/CacheVoid/actions/workflows/windows.yml)
+### Sobrou
 
-### Sobrou · Android and Windows
+<sub>ANDROID &nbsp; / &nbsp; WINDOWS</sub>
 
-How much can I spend today and still stay within my monthly budget? Sobrou uses your remaining balance and the days left in the month to calculate a daily allowance. You can start tracking expenses without an account.
+**How much can I spend today?** Sobrou turns a monthly budget into a daily allowance based on what’s left and how many days remain. No account required.
 
-| Edition | Highlights |
-| --- | --- |
-| [**Android**](https://github.com/Thiago-Roqu3/Sobrou) | Track installments, set category limits and check your balance from a home screen widget. |
-| [**Windows**](https://github.com/Thiago-Roqu3/Sobrou-Desktop) | Compare spending across months in a native **Rust** and **Slint** app with a local **SQLCipher** database and optional Windows Hello access. |
+| Edition | What you can do |
+| :--- | :--- |
+| [**Android**](https://github.com/Thiago-Roqu3/Sobrou) | Plan installments, set category limits and check your balance from a home screen widget. |
+| [**Windows**](https://github.com/Thiago-Roqu3/Sobrou-Desktop) | Compare spending across months and lock the app with Windows Hello. Built with Rust, Slint and SQLCipher. |
 
-## Security work
+## Security
 
-In my [fork of Raul Otimização](https://github.com/Thiago-Roqu3/painelraulteste), I work on security hardening and regression tests for an **Electron** and **React** app. One area I focus on is how the interface requests privileged Windows operations.
-
----
-
-[All repositories](https://github.com/Thiago-Roqu3?tab=repositories) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3AThiago-Roqu3)
+In my [fork of Raul Otimização](https://github.com/Thiago-Roqu3/painelraulteste), I work on security hardening and regression tests. I focus on how the React interface requests privileged Windows operations through Electron.
