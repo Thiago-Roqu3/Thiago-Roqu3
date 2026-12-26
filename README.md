@@ -10,7 +10,7 @@
 <h2 align="center">Languages</h2>
 
 <p align="center">
-  <img src="assets/languages.svg" width="600" alt="Rust, Kotlin, JavaScript and PowerShell">
+  <img src="assets/languages.svg" width="760" alt="Rust · Kotlin · JavaScript · PHP · C">
 </p>
 
 ## Selected work
