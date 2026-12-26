@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="146" viewBox="0 0 600 146" role="img" aria-label="Rust, Kotlin, JavaScript, PowerShell">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061831"/><stop offset="1" stop-color="#080a20"/></linearGradient>
+<linearGradient id="glass" x2=".65" y2="1"><stop stop-color="#fff" stop-opacity=".85"/><stop offset=".54" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#3345ff" stop-opacity=".32"/></linearGradient>
+</defs>
+<rect width="600" height="146" rx="28" fill="url(#bg)"/>
+<g transform="translate(75 0)" text-anchor="middle" font-family="DejaVu Sans, sans-serif">
+<rect x="-30" y="24" width="60" height="60" rx="18" fill="#abdcff"/>
+<rect x="-30" y="24" width="60" height="60" rx="18" fill="url(#glass)" stroke="#fff" stroke-opacity=".45"/>
+<text y="64" font-weight="bold" font-size="28" fill="#081633">R</text>
+<text y="116" fill="#eaf4ff" font-size="18">Rust</text></g>
+<g transform="translate(225 0)" text-anchor="middle" font-family="DejaVu Sans, sans-serif">
+<rect x="-30" y="24" width="60" height="60" rx="18" fill="#a99bff"/>
+<rect x="-30" y="24" width="60" height="60" rx="18" fill="url(#glass)" stroke="#fff" stroke-opacity=".45"/>
+<text y="64" font-weight="bold" font-size="28" fill="#081633">K</text>
+<text y="116" fill="#eaf4ff" font-size="18">Kotlin</text></g>
+<g transform="translate(375 0)" text-anchor="middle" font-family="DejaVu Sans, sans-serif">
+<rect x="-30" y="24" width="60" height="60" rx="18" fill="#6de7ff"/>
+<rect x="-30" y="24" width="60" height="60" rx="18" fill="url(#glass)" stroke="#fff" stroke-opacity=".45"/>
+<text y="64" font-weight="bold" font-size="28" fill="#081633">JS</text>
+<text y="116" fill="#eaf4ff" font-size="18">JavaScript</text></g>
+<g transform="translate(525 0)" text-anchor="middle" font-family="DejaVu Sans, sans-serif">
+<rect x="-30" y="24" width="60" height="60" rx="18" fill="#78acff"/>
+<rect x="-30" y="24" width="60" height="60" rx="18" fill="url(#glass)" stroke="#fff" stroke-opacity=".45"/>
+<text y="64" font-weight="bold" font-size="28" fill="#081633">&gt;_</text>
+<text y="116" fill="#eaf4ff" font-size="18">PowerShell</text></g>
+</svg>

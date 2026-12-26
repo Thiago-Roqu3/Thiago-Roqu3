@@ -4,8 +4,14 @@
   <p><strong>Software developer · Windows &amp; Android</strong></p>
   <p>I build apps that work offline and keep your data on your device.<br>
   I care about the details that help people make decisions, from reviewing files before deletion to planning a daily budget.</p>
-  <p><a href="#selected-work">Selected work</a> &nbsp; · &nbsp; <a href="#security">Security</a> &nbsp; · &nbsp; <a href="https://github.com/Thiago-Roqu3?tab=repositories">All repositories ↗</a></p>
+  <p><a href="#languages">Languages</a> &nbsp; · &nbsp; <a href="#selected-work">Selected work</a> &nbsp; · &nbsp; <a href="#security">Security</a> &nbsp; · &nbsp; <a href="https://github.com/Thiago-Roqu3?tab=repositories">All repositories ↗</a></p>
 </div>
+
+<h2 align="center">Languages</h2>
+
+<p align="center">
+  <img src="assets/languages.svg" width="600" alt="Rust, Kotlin, JavaScript and PowerShell">
+</p>
 
 ## Selected work
 
