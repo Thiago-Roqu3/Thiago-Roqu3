@@ -15,13 +15,13 @@
 
 ## Selected work
 
-### [CacheVoid](https://github.com/Thiago-Roqu3/CacheVoid)
+### [TR Tweaks](https://github.com/Thiago-Roqu3/TR-Tweaks)
 
 <sub>WINDOWS &nbsp; / &nbsp; Rust</sub>
 
-Find out which apps are taking up disk space. CacheVoid groups caches by app, finds duplicate files and shows exactly which paths will be removed before you confirm.
+TR Tweaks helps you free up disk space and tune Windows for your hardware. Review files before deleting them, compare performance, and restore backed-up settings.
 
-[Releases](https://github.com/Thiago-Roqu3/CacheVoid/releases) &nbsp; · &nbsp; [Windows tests](https://github.com/Thiago-Roqu3/CacheVoid/actions/workflows/windows.yml)
+[Releases](https://github.com/Thiago-Roqu3/TR-Tweaks/releases) &nbsp; · &nbsp; [Windows tests](https://github.com/Thiago-Roqu3/TR-Tweaks/actions/workflows/windows.yml)
 
 ### Sobrou
 
